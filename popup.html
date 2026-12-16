@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="UTF-8">
+  <style>
+    body { width: 400px; padding: 20px; font-family: sans-serif; background: #1a1a2e; color: #eee; }
+    h1 { color: #00d4ff; font-size: 18px; margin-bottom: 15px; }
+    .btn { padding: 10px 20px; border: none; border-radius: 6px; cursor: pointer; font-size: 14px; font-weight: bold; }
+    #startBtn { background: #00d4ff; color: #1a1a2e; }
+    #stopBtn { background: #ff4757; color: white; display: none; }
+    #bestMove { font-size: 32px; font-weight: bold; color: #00d4ff; margin: 20px 0; text-align: center; font-family: monospace; }
+    .board { width: 320px; height: 320px; border: 2px solid #333; margin: 0 auto; display: grid; grid-template-columns: repeat(8, 1fr); grid-template-rows: repeat(8, 1fr); }
+    .square { width: 40px; height: 40px; }
+    .white { background: #e8dcc8; }
+    .black { background: #7b6e5d; }
+    #arrow { position: absolute; width: 320px; height: 320px; pointer-events: none; }
+    .container { position: relative; }
+  </style>
+</head>
+<body>
+  <h1>ChessCheat Pro</h1>
+  <button class="btn" id="startBtn">Start</button>
+  <button class="btn" id="stopBtn">Stop</button>
+  <div id="bestMove">---</div>
+  <div class="container">
+    <div class="board" id="board"></div>
+    <svg id="arrow" width="320" height="320"></svg>
+  </div>
+  <script src="popup.js"></script>
+</body>
+</html>
