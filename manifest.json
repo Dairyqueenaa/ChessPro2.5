@@ -1,0 +1,23 @@
+{
+  "manifest_version": 3,
+  "name": "ChessCheat Pro",
+  "version": "1.0",
+  "description": "Stockfish analysis popup for second monitor",
+  "permissions": ["activeTab", "scripting", "tabs"],
+  "host_permissions": ["https://www.chess.com/*"],
+  "background": {
+    "service_worker": "background.js"
+  },
+  "action": {
+    "default_popup": "popup.html"
+  },
+  "web_accessible_resources": [
+    {
+      "resources": ["engine/stockfish.js", "engine/stockfish.wasm"],
+      "matches": ["<all_urls>"]
+    }
+  ],
+  "content_security_policy": {
+    "extension_pages": "script-src 'self' 'wasm-unsafe-eval'; object-src 'self';"
+  }
+}
